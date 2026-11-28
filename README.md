@@ -1,4 +1,4 @@
-# Who Should Sales Call First? Predicting Auto-Insurance Quote Conversion
+# Predicting Auto-Insurance Quote Conversion
 
 An end-to-end tabular machine-learning project from the **2026 Travelers University Modeling Competition (UMC)**. The task: estimate the probability that an auto-insurance quote converts into a bound policy, so a sales team with fixed hours can follow up on the most promising quotes first.
 
