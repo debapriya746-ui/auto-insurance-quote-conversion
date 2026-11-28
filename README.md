@@ -1,6 +1,13 @@
 # Predicting Auto-Insurance Quote Conversion
 
-An end-to-end tabular machine-learning project from the **2026 Travelers University Modeling Competition (UMC)**. The task: estimate the probability that an auto-insurance quote converts into a bound policy, so a sales team with fixed hours can follow up on the most promising quotes first.
+An end-to-end tabular machine-learning project from the **2026 Travelers University Modeling Competition (UMC)**. The task: estimate the probability that an auto-insurance quote converts into a bound policy.
+
+The model gives every quote a conversion score and ranks quotes from most to least likely to convert. A business can use that ranking in several ways, for example:
+- prioritizing agent follow-up when time is limited
+- targeting marketing or retention spend
+- testing pricing and discount strategies on specific segments
+- forecasting new-business volume
+- finding the segments where quotes are least likely to convert
 
 | | |
 |---|---|
