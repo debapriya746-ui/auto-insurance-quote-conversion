@@ -1,0 +1,15 @@
+[project]
+name = "travelers-umc-2026-quote-conversion"
+version = "1.0.0"
+description = "Predicting auto-insurance quote conversion (Travelers UMC 2026)"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["deck/build/node_modules"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src", "experiments", "models", "diagnostics", "variable_selection", "eda", "deck"]

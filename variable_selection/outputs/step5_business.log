@@ -1,0 +1,60 @@
+                feature expected direction_2015_16 direction_2017_18  effect_size_2015_16  effect_size_2017_18 agrees_with_hypothesis
+               AGE_MEAN        ?            curved            curved               0.2383               0.2346          open question
+               CAT_ZONE        -                 -                 -               0.1455               0.1356                    yes
+DRIVER_X_VEH_ROWS_GROUP        ?            levels            levels               0.1326               0.1461          open question
+              EDU_SHARE        +                 +                 +               0.1073               0.2248                    yes
+         LOG_QUOTED_AMT        -                 -                 -               0.0986               0.0571                    yes
+           DISCOUNT_IND        +            levels            levels               0.0939               0.0656          open question
+      PRIOR_CARRIER_GRP        ?            levels            levels               0.0933               0.0956          open question
+               STATE_CD        ?            levels            levels               0.0908               0.0946          open question
+      PRICE_PER_VEHICLE        -                 -                 -               0.0774               0.0757                    yes
+                   ZIP3        ?            levels            levels               0.0597               0.0820          open question
+           COV_PKG_TYPE        ?            levels            levels               0.0510               0.0489          open question
+           CREDIT_SCORE        +                 +                 +               0.0495               0.0455                    yes
+           PRIMARY_MAKE        ?            levels            levels               0.0456               0.0480          open question
+          DEPENDENT_CNT        -                 -                 -               0.0375               0.0365                    yes
+           VEH_AGE_MEAN        ?                 -                 -               0.0334               0.0321          open question
+               ERA_2017        ?            curved            curved               0.0312               0.0559          open question
+             QUOTE_YEAR        ?                 -            curved               0.0282               0.0484          open question
+            NUM_DRIVERS        -                 -            curved               0.0250               0.0230        only in one era
+      ACCIDENT_FREE_MIN        +            curved            curved               0.0248               0.0257                     no
+               VEH_ROWS        ?                 -            curved               0.0209               0.0218          open question
+        VEH_SAFETY_MEAN        +            curved            curved               0.0199               0.0204                     no
+     SAFETY_RATING_MEAN        +                 +                 +               0.0194               0.0192                    yes
+           COMMUTE_MEAN        -                 -                 -               0.0192               0.0190                    yes
+        PRIMARY_PARKING        ?            levels            levels               0.0192               0.0200          open question
+            OWNER_SHARE        +                 +                 +               0.0166               0.0165                    yes
+           MILEAGE_MEAN        -            curved                 +               0.0158               0.0156                     no
+                AGE_MIN        +            curved            curved               0.0151               0.0146                     no
+                AGE_MAX        ?                 -                 -               0.0144               0.0147          open question
+         VEH_PER_DRIVER        ?                 +                 +               0.0127               0.0121          open question
+            VEH_AGE_MAX        ?                 +                 +               0.0092               0.0095          open question
+          QUOTE_CHANNEL        ?            levels            levels               0.0089               0.0091          open question
+             MALE_SHARE        ?                 -                 -               0.0087               0.0085          open question
+       ANTI_THEFT_SHARE        +            curved            curved               0.0076               0.0073                     no
+       DAYS_TO_FOLLOWUP        -                 +            curved               0.0075               0.0073                     no
+            QUOTE_MONTH        ?                 -                 -               0.0074               0.0076          open question
+           GARAGE_SHARE        +                 +                 +               0.0071               0.0075                    yes
+          TOTAL_NUM_VEH        ?                 +                 +               0.0068               0.0067          open question
+         FINANCED_SHARE        -            curved            curved               0.0051               0.0051                     no
+       PRIOR_CLAIMS_CNT        ?            curved            curved               0.0051               0.0049          open question
+       TELEMATICS_SHARE        +                 -                 -               0.0042               0.0042                     no
+          MARRIED_SHARE        +                 -                 -               0.0039               0.0039                     no
+        MULTI_QUOTE_IND        -            curved            curved               0.0037               0.0037                     no
+        HOME_POLICY_IND        +            levels            levels               0.0008               0.0011          open question
+
+Contradicts the hypothesis:
+          feature expected                                       detail_2015_16                                            detail_2017_18
+      NUM_DRIVERS        -          rho -0.54; highest effect for values 2 to 2               rho +0.10; highest effect for values 2 to 3
+ACCIDENT_FREE_MIN        +          rho -0.09; highest effect for values 0 to 4               rho -0.11; highest effect for values 0 to 4
+  VEH_SAFETY_MEAN        +   rho +0.26; highest effect for values 6.675 to 7.28        rho +0.23; highest effect for values 6.692 to 7.31
+     MILEAGE_MEAN        -  rho +0.30; highest effect for values 14900 to 17175       rho +0.31; highest effect for values 14875 to 17240
+          AGE_MIN        +        rho +0.07; highest effect for values 41 to 52             rho +0.03; highest effect for values 40 to 52
+ ANTI_THEFT_SHARE        + rho -0.19; highest effect for values 0.333333 to 0.5      rho -0.13; highest effect for values 0.333333 to 0.5
+ DAYS_TO_FOLLOWUP        -        rho +0.39; highest effect for values 23 to 60             rho +0.14; highest effect for values 13 to 23
+   FINANCED_SHARE        -      rho +0.16; highest effect for values 0.5 to 0.5           rho +0.17; highest effect for values 0.5 to 0.5
+ TELEMATICS_SHARE        +          rho -0.53; highest effect for values 0 to 0               rho -0.51; highest effect for values 0 to 0
+    MARRIED_SHARE        + rho -0.52; highest effect for values 0.333333 to 0.6 rho -0.52; highest effect for values 0.333333 to 0.666667
+  MULTI_QUOTE_IND        -          rho -0.23; highest effect for values 0 to 0               rho -0.26; highest effect for values 0 to 0
+
+Regulated or sensitive: ['AGE_MEAN', 'EDU_SHARE', 'ZIP3', 'CREDIT_SCORE', 'AGE_MIN', 'AGE_MAX', 'MALE_SHARE', 'MARRIED_SHARE']

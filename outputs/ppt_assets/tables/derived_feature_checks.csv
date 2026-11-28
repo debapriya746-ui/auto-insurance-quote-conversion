@@ -1,0 +1,7 @@
+split,derived_feature,source_feature,observed_formula,rows_compared,matching_rows,match_rate
+training,CREDIT_SCORE_SCALED,CREDIT_SCORE,divide by 100,21980,21980,1.0
+training,MONTHLY_PREMIUM,QUOTED_AMT,"divide by 12, round to cents",22073,22073,1.0
+validation,CREDIT_SCORE_SCALED,CREDIT_SCORE,divide by 100,7330,7330,1.0
+validation,MONTHLY_PREMIUM,QUOTED_AMT,"divide by 12, round to cents",7359,7359,1.0
+holdout,CREDIT_SCORE_SCALED,CREDIT_SCORE,divide by 100,7337,7337,1.0
+holdout,MONTHLY_PREMIUM,QUOTED_AMT,"divide by 12, round to cents",7352,7352,1.0

@@ -1,0 +1,17 @@
+outer 0 done (337s)
+outer 1 done (322s)
+outer 2 done (302s)
+outer 3 done (300s)
+outer 4 done (304s)
+                       mean_auc  gain_vs_fresh  wins_vs_fresh
+set                                                          
+all_old_families         0.7042         0.0101              5
+old_team_set             0.7038         0.0097              5
+linked_vehicle_group     0.7024         0.0084              5
+vehicle_rows             0.7005         0.0065              5
+spreads                  0.6958         0.0018              4
+price_bin                0.6952         0.0011              3
+full_zip                 0.6948         0.0007              3
+vehicle_safety_minmax    0.6947         0.0006              3
+fresh_all                0.6941         0.0000              0
+primary_driver           0.6926        -0.0015              0

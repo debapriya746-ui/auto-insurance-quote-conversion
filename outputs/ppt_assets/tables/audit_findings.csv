@@ -1,0 +1,7 @@
+finding,observation,interpretation,status
+SPLIT_FLAG is stale,Every split is marked Train.,Ignore as a split identifier or model feature.,confirmed field inconsistency
+CALL_NOTE is unavailable outside training,Training conversion rate is 12.44% with nonblank notes versus 8.40% without.,Outcome-adjacent text; timing is undocumented. Exclude unless rules confirm prediction-time availability.,potential leakage / availability risk
+Validation is class-stratified,Training contains exactly 3x validation examples in each target class.,Consistent with a stratified holdback; validation may not represent a future/time-based test.,design caveat
+Vehicle totals disagree across tables,Policy counts differ from linked vehicle rows for roughly 79% of policies in every split.,Confirm definitions/population scope before labeling as data corruption.,cross-table inconsistency
+Redundant numeric features,Scaled credit equals credit/100; monthly premium equals quoted amount/12 rounded to cents.,"Duplicate information, not target leakage.",confirmed redundancy
+No exact duplicate rows,No repeated full rows in provided CSVs.,Driver rows may repeat POLICY_ID by design.,no issue detected

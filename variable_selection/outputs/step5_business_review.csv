@@ -1,0 +1,44 @@
+feature,group,expected,effect_size_2015_16,direction_2015_16,detail_2015_16,effect_size_2017_18,direction_2017_18,detail_2017_18,agrees_with_hypothesis,regulatory_flag
+AGE_MEAN,household_age,?,0.2383,curved,rho +0.20; highest effect for values 37 to 45.5,0.2346,curved,rho +0.25; highest effect for values 36 to 45,open question,Age: allowed in most states but scrutinised for fairness
+CAT_ZONE,cat_zone,-,0.1455,-,rho -0.94; highest effect for values 1 to 1,0.1356,-,rho -0.93; highest effect for values 1 to 1,yes,
+DRIVER_X_VEH_ROWS_GROUP,listed_vehicles,?,0.1326,levels,best 1-2 drivers x 1-2 cars (+0.26); worst 4+ drivers x 3-4 cars (-0.30),0.1461,levels,best 1-2 drivers x 1-2 cars (+0.29); worst 4+ drivers x 3-4 cars (-0.28),open question,
+EDU_SHARE,education,+,0.1073,+,rho +0.88; highest effect for values 1 to 1,0.2248,+,rho +0.91; highest effect for values 1 to 1,yes,Education: restricted in several states; strong income and race proxy
+LOG_QUOTED_AMT,price,-,0.0986,-,rho -0.91; highest effect for values 2.70805 to 7.59639,0.0571,-,rho -0.84; highest effect for values 4.14313 to 7.58426,yes,
+DISCOUNT_IND,discount,+,0.0939,levels,best Yes (+0.18); worst No (-0.06),0.0656,levels,best Yes (+0.12); worst No (-0.04),open question,
+PRIOR_CARRIER_GRP,prior_carrier,?,0.0933,levels,best Carrier_8 (+0.20); worst Carrier_5 (-0.14),0.0956,levels,best Carrier_8 (+0.22); worst Carrier_5 (-0.15),open question,
+STATE_CD,state,?,0.0908,levels,best NY (+0.14); worst AL (-0.14),0.0946,levels,best NY (+0.15); worst AL (-0.14),open question,
+PRICE_PER_VEHICLE,price,-,0.0774,-,rho -0.95; highest effect for values 5 to 562.75,0.0757,-,rho -0.95; highest effect for values 10.5 to 556.5,yes,
+ZIP3,zip,?,0.0597,levels,best 100 (+0.39); worst 132 (-0.07),0.082,levels,best 100 (+0.77); worst 132 (-0.09),open question,ZIP code: geographic proxy; redlining and disparate-impact concerns
+COV_PKG_TYPE,coverage,?,0.051,levels,best Low (+0.09); worst High (-0.05),0.0489,levels,best Low (+0.09); worst High (-0.04),open question,
+CREDIT_SCORE,credit,+,0.0495,+,rho +0.97; highest effect for values 715 to 850,0.0455,+,rho +0.97; highest effect for values 716 to 842,yes,"Credit-based insurance score: banned or limited in CA, MA, HI, MI and others"
+PRIMARY_MAKE,vehicle_make,?,0.0456,levels,best MERCEDES-BENZ (+0.05); worst CHEVROLET (-0.09),0.048,levels,best MERCEDES-BENZ (+0.05); worst CHEVROLET (-0.09),open question,
+DEPENDENT_CNT,living_status,-,0.0375,-,rho -0.43; highest effect for values 0 to 1,0.0365,-,rho -0.43; highest effect for values 0 to 1,yes,
+VEH_AGE_MEAN,vehicle_age,?,0.0334,-,rho -0.70; highest effect for values 0 to 4,0.0321,-,rho -0.69; highest effect for values 0 to 4,open question,
+ERA_2017,time,?,0.0312,curved,rho +nan; highest effect for values 0 to 0,0.0559,curved,rho +nan; highest effect for values 1 to 1,open question,
+QUOTE_YEAR,time,?,0.0282,-,rho -0.32; highest effect for values 2015 to 2015,0.0484,curved,rho -0.21; highest effect for values 2017 to 2017,open question,
+NUM_DRIVERS,household_size,-,0.025,-,rho -0.54; highest effect for values 2 to 2,0.023,curved,rho +0.10; highest effect for values 2 to 3,only in one era,
+ACCIDENT_FREE_MIN,driving_record,+,0.0248,curved,rho -0.09; highest effect for values 0 to 4,0.0257,curved,rho -0.11; highest effect for values 0 to 4,no,
+VEH_ROWS,listed_vehicles,?,0.0209,-,rho -0.33; highest effect for values 2 to 3,0.0218,curved,rho -0.28; highest effect for values 2 to 3,open question,
+VEH_SAFETY_MEAN,vehicle_safety,+,0.0199,curved,rho +0.26; highest effect for values 6.675 to 7.28,0.0204,curved,rho +0.23; highest effect for values 6.692 to 7.31,no,
+SAFETY_RATING_MEAN,driving_record,+,0.0194,+,rho +0.41; highest effect for values 75 to 81.75,0.0192,+,rho +0.40; highest effect for values 74 to 81,yes,
+COMMUTE_MEAN,usage,-,0.0192,-,rho -0.84; highest effect for values 1 to 13.5,0.019,-,rho -0.84; highest effect for values 1 to 13.5,yes,
+PRIMARY_PARKING,parking,?,0.0192,levels,best street (+0.07); worst unknown (+0.00),0.02,levels,best street (+0.08); worst unknown (+0.00),open question,
+OWNER_SHARE,living_status,+,0.0166,+,rho +0.80; highest effect for values 1 to 1,0.0165,+,rho +0.79; highest effect for values 1 to 1,yes,
+MILEAGE_MEAN,usage,-,0.0158,curved,rho +0.30; highest effect for values 14900 to 17175,0.0156,+,rho +0.31; highest effect for values 14875 to 17240,no,
+AGE_MIN,household_age,+,0.0151,curved,rho +0.07; highest effect for values 41 to 52,0.0146,curved,rho +0.03; highest effect for values 40 to 52,no,Age: allowed in most states but scrutinised for fairness
+AGE_MAX,household_age,?,0.0144,-,rho -0.85; highest effect for values 16 to 42,0.0147,-,rho -0.85; highest effect for values 16 to 41,open question,Age: allowed in most states but scrutinised for fairness
+VEH_PER_DRIVER,fleet_size,?,0.0127,+,rho +0.77; highest effect for values 2 to 3,0.0121,+,rho +0.70; highest effect for values 2 to 3,open question,
+VEH_AGE_MAX,vehicle_age,?,0.0092,+,rho +0.63; highest effect for values 7 to 9,0.0095,+,rho +0.60; highest effect for values 9 to 16,open question,
+QUOTE_CHANNEL,channel,?,0.0089,levels,best agent (+0.01); worst online (-0.00),0.0091,levels,best agent (+0.01); worst online (-0.01),open question,
+MALE_SHARE,gender,?,0.0087,-,rho -0.92; highest effect for values 0 to 0,0.0085,-,rho -0.93; highest effect for values 0 to 0,open question,"Gender: banned as a rating factor in several states (e.g. CA, MA, HI, MI, PA, MT, NC)"
+ANTI_THEFT_SHARE,vehicle_safety,+,0.0076,curved,rho -0.19; highest effect for values 0.333333 to 0.5,0.0073,curved,rho -0.13; highest effect for values 0.333333 to 0.5,no,
+DAYS_TO_FOLLOWUP,followup,-,0.0075,+,rho +0.39; highest effect for values 23 to 60,0.0073,curved,rho +0.14; highest effect for values 13 to 23,no,
+QUOTE_MONTH,season,?,0.0074,-,rho -0.87; highest effect for values 1 to 3,0.0076,-,rho -0.88; highest effect for values 1 to 3,open question,
+GARAGE_SHARE,vehicle_safety,+,0.0071,+,rho +0.52; highest effect for values 0.5 to 0.666667,0.0075,+,rho +0.62; highest effect for values 0.5 to 0.666667,yes,
+TOTAL_NUM_VEH,fleet_size,?,0.0068,+,rho +0.37; highest effect for values 5 to 8,0.0067,+,rho +0.38; highest effect for values 5 to 8,open question,
+FINANCED_SHARE,financing,-,0.0051,curved,rho +0.16; highest effect for values 0.5 to 0.5,0.0051,curved,rho +0.17; highest effect for values 0.5 to 0.5,no,
+PRIOR_CLAIMS_CNT,claims,?,0.0051,curved,rho -0.04; highest effect for values 1 to 1,0.0049,curved,rho -0.04; highest effect for values 1 to 1,open question,
+TELEMATICS_SHARE,telematics,+,0.0042,-,rho -0.53; highest effect for values 0 to 0,0.0042,-,rho -0.51; highest effect for values 0 to 0,no,
+MARRIED_SHARE,marital,+,0.0039,-,rho -0.52; highest effect for values 0.333333 to 0.6,0.0039,-,rho -0.52; highest effect for values 0.333333 to 0.666667,no,Marital status: restricted in some states; proxy concerns
+MULTI_QUOTE_IND,shopping,-,0.0037,curved,rho -0.23; highest effect for values 0 to 0,0.0037,curved,rho -0.26; highest effect for values 0 to 0,no,
+HOME_POLICY_IND,home_bundle,+,0.0008,levels,best Y (+0.00); worst N (-0.00),0.0011,levels,best N (+0.00); worst Y (-0.00),open question,

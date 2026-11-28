@@ -1,0 +1,13 @@
+model,feature_set,nfeat,cv_auc,cv_lift
+catboost,stable-31,31,0.703,2.579
+catboost,stable-loose,69,0.6999,2.515
+catboost,ALL,107,0.6985,2.509
+xgboost,stable-31,31,0.6964,2.506
+xgboost,stable-loose,69,0.693,2.512
+xgboost,ALL,107,0.6909,2.521
+lightgbm,stable-31,31,0.6891,2.427
+lightgbm,stable-loose,69,0.6847,2.384
+lightgbm,ALL,107,0.6824,2.354
+randomforest,stable-31,31,0.6818,2.275
+randomforest,stable-loose,69,0.6773,2.29
+randomforest,ALL,107,0.6712,2.202

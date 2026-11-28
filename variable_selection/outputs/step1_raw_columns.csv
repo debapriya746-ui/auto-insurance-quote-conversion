@@ -1,0 +1,47 @@
+table,raw_column,how_used
+policies,QUOTE_DT,"QUOTE_YEAR, ERA_2017, QUOTE_MONTH"
+policies,DISCOUNT_IND,candidate as is
+policies,HOME_POLICY_IND,candidate as is
+policies,ZIP_CD,ZIP3 (full ZIP too sparse)
+policies,STATE_CD,candidate as is
+policies,QUOTED_AMT,"LOG_QUOTED_AMT, PRICE_PER_VEHICLE"
+policies,PRIOR_CARRIER_GRP,candidate as is
+policies,CREDIT_SCORE,candidate as is
+policies,COV_PKG_TYPE,candidate as is
+policies,CAT_ZONE,candidate as is
+policies,NUM_DRIVERS,candidate as is
+policies,NUM_LOANED_VEH,FINANCED_SHARE (from vehicle rows)
+policies,NUM_OWNED_VEH,TOTAL_NUM_VEH
+policies,NUM_LEASED_VEH,FINANCED_SHARE (from vehicle rows)
+policies,TOTAL_NUM_VEH,candidate as is
+policies,SPLIT_FLAG,decided in step 2
+policies,PRIMARY_PARKING,candidate as is
+policies,CALL_NOTE,decided in step 2
+policies,QUOTE_CHANNEL,candidate as is
+policies,PRIOR_CLAIMS_CNT,candidate as is
+policies,MULTI_QUOTE_IND,candidate as is
+policies,DAYS_TO_FOLLOWUP,candidate as is
+policies,MONTHLY_PREMIUM,decided in step 2
+policies,CREDIT_SCORE_SCALED,decided in step 2
+drivers,GENDER,MALE_SHARE
+drivers,LIVING_STATUS,"OWNER_SHARE, DEPENDENT_CNT"
+drivers,DRIVER_AGE,AGE_MEAN/MIN/MAX
+drivers,SAFETY_RATING,SAFETY_RATING_MEAN
+drivers,HIGH_EDU_IND,EDU_SHARE
+drivers,MARITAL_STATUS,MARRIED_SHARE
+drivers,COMMUTE_MILES_DAILY,COMMUTE_MEAN
+drivers,TELEMATICS_OPT_IN,TELEMATICS_SHARE
+drivers,ACCIDENT_FREE_YRS,ACCIDENT_FREE_MIN
+drivers,SAFETY_SCORE_ADJ,decided in step 2
+drivers,DRIVER_AGE_MONTHS,decided in step 2
+vehicles,CAR_NO,identifies car 1 for PRIMARY_MAKE
+vehicles,OWNERSHIP_TYPE,FINANCED_SHARE
+vehicles,COLOR,not used: no business hypothesis for car colour
+vehicles,VEHICLE_AGE,VEH_AGE_MEAN/MAX
+vehicles,MAKE_MODEL,PRIMARY_MAKE (make of car 1)
+vehicles,ANNUAL_MILEAGE,MILEAGE_MEAN
+vehicles,ANTI_THEFT_IND,ANTI_THEFT_SHARE
+vehicles,SAFETY_FEATURE_SCORE,VEH_SAFETY_MEAN
+vehicles,GARAGE_IND,GARAGE_SHARE
+vehicles,VEHICLE_AGE_MONTHS,decided in step 2
+vehicles,DEPRECIATION_FACTOR,decided in step 2

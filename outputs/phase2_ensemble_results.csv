@@ -1,0 +1,5 @@
+method,auc
+best_solo_xgboost,0.6975127207162973
+simple_average,0.6981269686133551
+rank_average,0.6991133307548358
+logistic_stacker,0.6988118839398206

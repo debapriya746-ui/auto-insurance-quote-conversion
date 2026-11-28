@@ -1,0 +1,6 @@
+split,label,meaning,policies,share
+training,1,converted,2472,0.11174396528342827
+training,0,not converted,19650,0.8882560347165718
+validation,1,converted,824,0.11174396528342827
+validation,0,not converted,6550,0.8882560347165718
+holdout,n/a,no holdout labels,7375,

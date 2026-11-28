@@ -1,0 +1,27 @@
+SPLIT_FLAG             DROP     constant: values ['Train'] in labeled and holdout
+POLICY_ID              DROP     identifier, no meaning
+CALL_NOTE              DROP     in holdout=False; in validation=False; written after the quote (explains why not bound); present exactly when CREDIT_SCORE>=600 in 100.0% of training rows
+MONTHLY_PREMIUM        DROP     = QUOTED_AMT / 12 in 100.0% of rows
+CREDIT_SCORE_SCALED    DROP     = CREDIT_SCORE / 100 in 100.0% of rows
+SAFETY_SCORE_ADJ       DROP     = 1.25 x SAFETY_RATING in 100.0% of rows
+DRIVER_AGE_MONTHS      DROP     = 12 x DRIVER_AGE in 100.0% of rows
+VEHICLE_AGE_MONTHS     DROP     = 12 x VEHICLE_AGE in 100.0% of rows
+DEPRECIATION_FACTOR    DROP     correlation with VEHICLE_AGE = 0.999 (age-based formula)
+
+Highest remaining numeric correlations (for information):
+QUOTE_YEAR      ERA_2017         0.899
+NUM_DRIVERS     DEPENDENT_CNT    0.889
+AGE_MEAN        AGE_MIN          0.887
+LOG_QUOTED_AMT  CREDIT_SCORE     0.773
+VEH_AGE_MEAN    VEH_AGE_MAX      0.755
+AGE_MIN         DEPENDENT_CNT    0.717
+
+Drift labeled vs holdout (top 5 PSI):
+          feature    psi status
+             ZIP3 0.0213 stable
+     PRIMARY_MAKE 0.0040 stable
+      QUOTE_MONTH 0.0021 stable
+ACCIDENT_FREE_MIN 0.0020 stable
+      VEH_AGE_MAX 0.0016 stable
+
+Kept 43 of 43 candidates for step 3.

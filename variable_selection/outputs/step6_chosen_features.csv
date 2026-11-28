@@ -1,0 +1,17 @@
+feature,group
+AGE_MEAN,household_age
+AGE_MIN,household_age
+AGE_MAX,household_age
+EDU_SHARE,education
+QUOTE_YEAR,time
+ERA_2017,time
+LOG_QUOTED_AMT,price
+PRICE_PER_VEHICLE,price
+VEH_ROWS,listed_vehicles
+DRIVER_X_VEH_ROWS_GROUP,listed_vehicles
+CAT_ZONE,cat_zone
+PRIOR_CARRIER_GRP,prior_carrier
+ZIP3,zip
+STATE_CD,state
+DISCOUNT_IND,discount
+COV_PKG_TYPE,coverage

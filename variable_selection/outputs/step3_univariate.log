@@ -1,0 +1,53 @@
+LOG_QUOTED_AMT       AUC all 0.565 | 15-16 0.593 | 17-18 0.524 | noise 0.508 | IV 0.083 | signal True
+PRICE_PER_VEHICLE    AUC all 0.564 | 15-16 0.581 | 17-18 0.522 | noise 0.499 | IV 0.065 | signal True
+CREDIT_SCORE         AUC all 0.560 | 15-16 0.579 | 17-18 0.519 | noise 0.506 | IV 0.053 | signal True
+PRIOR_CARRIER_GRP    AUC all 0.551 | 15-16 0.544 | 17-18 0.567 | noise 0.506 | IV 0.043 | signal True
+PRIOR_CLAIMS_CNT     AUC all 0.491 | 15-16 0.482 | 17-18 0.476 | noise 0.503 | IV 0.000 | signal False
+DISCOUNT_IND         AUC all 0.523 | 15-16 0.540 | 17-18 0.497 | noise 0.502 | IV 0.017 | signal True
+HOME_POLICY_IND      AUC all 0.516 | 15-16 0.529 | 17-18 0.499 | noise 0.506 | IV 0.009 | signal True
+COV_PKG_TYPE         AUC all 0.562 | 15-16 0.580 | 17-18 0.522 | noise 0.507 | IV 0.064 | signal True
+NUM_DRIVERS          AUC all 0.545 | 15-16 0.556 | 17-18 0.536 | noise 0.504 | IV 0.064 | signal True
+AGE_MEAN             AUC all 0.592 | 15-16 0.593 | 17-18 0.594 | noise 0.505 | IV 0.125 | signal True
+AGE_MIN              AUC all 0.567 | 15-16 0.568 | 17-18 0.561 | noise 0.509 | IV 0.066 | signal True
+AGE_MAX              AUC all 0.531 | 15-16 0.524 | 17-18 0.524 | noise 0.510 | IV 0.018 | signal True
+EDU_SHARE            AUC all 0.570 | 15-16 0.539 | 17-18 0.609 | noise 0.511 | IV 0.072 | signal True
+MARRIED_SHARE        AUC all 0.516 | 15-16 0.533 | 17-18 0.479 | noise 0.516 | IV 0.010 | signal True
+MALE_SHARE           AUC all 0.528 | 15-16 0.531 | 17-18 0.525 | noise 0.510 | IV 0.014 | signal True
+OWNER_SHARE          AUC all 0.549 | 15-16 0.537 | 17-18 0.555 | noise 0.510 | IV 0.054 | signal True
+DEPENDENT_CNT        AUC all 0.556 | 15-16 0.561 | 17-18 0.550 | noise 0.506 | IV 0.087 | signal True
+SAFETY_RATING_MEAN   AUC all 0.524 | 15-16 0.525 | 17-18 0.524 | noise 0.511 | IV 0.013 | signal True
+ACCIDENT_FREE_MIN    AUC all 0.504 | 15-16 0.508 | 17-18 0.490 | noise 0.509 | IV 0.006 | signal False
+COMMUTE_MEAN         AUC all 0.508 | 15-16 0.514 | 17-18 0.491 | noise 0.508 | IV 0.005 | signal True
+TELEMATICS_SHARE     AUC all 0.518 | 15-16 0.525 | 17-18 0.495 | noise 0.510 | IV 0.015 | signal True
+TOTAL_NUM_VEH        AUC all 0.495 | 15-16 0.488 | 17-18 0.505 | noise 0.510 | IV 0.004 | signal False
+VEH_PER_DRIVER       AUC all 0.528 | 15-16 0.540 | 17-18 0.507 | noise 0.501 | IV 0.026 | signal True
+VEH_AGE_MEAN         AUC all 0.492 | 15-16 0.489 | 17-18 0.483 | noise 0.507 | IV 0.003 | signal False
+VEH_AGE_MAX          AUC all 0.504 | 15-16 0.504 | 17-18 0.494 | noise 0.510 | IV 0.003 | signal False
+MILEAGE_MEAN         AUC all 0.505 | 15-16 0.514 | 17-18 0.488 | noise 0.511 | IV 0.004 | signal True
+VEH_SAFETY_MEAN      AUC all 0.497 | 15-16 0.501 | 17-18 0.503 | noise 0.514 | IV 0.003 | signal False
+ANTI_THEFT_SHARE     AUC all 0.500 | 15-16 0.503 | 17-18 0.483 | noise 0.508 | IV 0.003 | signal False
+GARAGE_SHARE         AUC all 0.503 | 15-16 0.506 | 17-18 0.487 | noise 0.505 | IV 0.004 | signal False
+FINANCED_SHARE       AUC all 0.517 | 15-16 0.499 | 17-18 0.518 | noise 0.513 | IV 0.007 | signal True
+PRIMARY_MAKE         AUC all 0.518 | 15-16 0.512 | 17-18 0.528 | noise 0.509 | IV 0.014 | signal True
+VEH_ROWS             AUC all 0.518 | 15-16 0.512 | 17-18 0.514 | noise 0.510 | IV 0.011 | signal True
+DRIVER_X_VEH_ROWS_GROUP AUC all 0.576 | 15-16 0.571 | 17-18 0.597 | noise 0.502 | IV 0.103 | signal True
+STATE_CD             AUC all 0.552 | 15-16 0.546 | 17-18 0.561 | noise 0.514 | IV 0.060 | signal True
+CAT_ZONE             AUC all 0.566 | 15-16 0.573 | 17-18 0.545 | noise 0.507 | IV 0.069 | signal True
+ZIP3                 AUC all 0.560 | 15-16 0.550 | 17-18 0.578 | noise 0.513 | IV 0.134 | signal True
+PRIMARY_PARKING      AUC all 0.494 | 15-16 0.505 | 17-18 0.499 | noise 0.505 | IV 0.001 | signal False
+QUOTE_CHANNEL        AUC all 0.503 | 15-16 0.507 | 17-18 0.486 | noise 0.514 | IV 0.001 | signal False
+MULTI_QUOTE_IND      AUC all 0.497 | 15-16 0.499 | 17-18 0.487 | noise 0.507 | IV 0.000 | signal False
+DAYS_TO_FOLLOWUP     AUC all 0.500 | 15-16 0.508 | 17-18 0.496 | noise 0.502 | IV 0.003 | signal True
+QUOTE_YEAR           AUC all 0.510 | 15-16 nan | 17-18 nan | noise 0.508 | IV 0.003 | signal True
+ERA_2017             AUC all 0.505 | 15-16 nan | 17-18 nan | noise 0.503 | IV 0.002 | signal True
+QUOTE_MONTH          AUC all 0.479 | 15-16 0.494 | 17-18 0.499 | noise 0.509 | IV 0.001 | signal False
+
+No signal in any era: ['PRIOR_CLAIMS_CNT', 'ACCIDENT_FREE_MIN', 'TOTAL_NUM_VEH', 'VEH_AGE_MEAN', 'VEH_AGE_MAX', 'VEH_SAFETY_MEAN', 'ANTI_THEFT_SHARE', 'GARAGE_SHARE', 'PRIMARY_PARKING', 'QUOTE_CHANNEL', 'MULTI_QUOTE_IND', 'QUOTE_MONTH']
+Largest era shifts:
+          feature  auc_2015_16  auc_2017_18  era_shift
+        EDU_SHARE        0.539        0.609      0.070
+   LOG_QUOTED_AMT        0.593        0.524     -0.069
+     CREDIT_SCORE        0.579        0.519     -0.060
+PRICE_PER_VEHICLE        0.581        0.522     -0.059
+     COV_PKG_TYPE        0.580        0.522     -0.058
+    MARRIED_SHARE        0.533        0.479     -0.055

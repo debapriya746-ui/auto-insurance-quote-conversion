@@ -1,0 +1,44 @@
+feature,group,theme,hypothesis,expected_direction,dtype,missing_share
+LOG_QUOTED_AMT,price,Price,Higher premium means less likely to buy,-,numeric,0.0022
+PRICE_PER_VEHICLE,price,Price,Premium per car shows how expensive the quote feels,-,numeric,0.0022
+CREDIT_SCORE,credit,Customer,Better credit means a more stable buyer,+,numeric,0.0063
+PRIOR_CARRIER_GRP,prior_carrier,Customer,Customers leaving some carriers are easier to win,?,categorical,0.0
+PRIOR_CLAIMS_CNT,claims,Customer,"More claims raise prices elsewhere, so may switch",?,numeric,0.0
+DISCOUNT_IND,discount,Customer,A discount makes the offer more attractive,+,categorical,0.0
+HOME_POLICY_IND,home_bundle,Customer,"Home policy holders bundle, so more likely to buy",+,categorical,0.0
+COV_PKG_TYPE,coverage,Customer,"Richer package means higher price, so less likely",?,categorical,0.0
+NUM_DRIVERS,household_size,Household,More drivers means more people must agree,-,numeric,0.0
+AGE_MEAN,household_age,Household,Mid-life households are settled buyers,?,numeric,0.0
+AGE_MIN,household_age,Household,A young driver raises price and hesitation,+,numeric,0.0
+AGE_MAX,household_age,Household,Oldest driver age adds life-stage information,?,numeric,0.0
+EDU_SHARE,education,Household,Educated households compare and decide faster,+,numeric,0.002
+MARRIED_SHARE,marital,Household,Married households are more stable buyers,+,numeric,0.0
+MALE_SHARE,gender,Household,"Gender mix, tested only so it can be reported",?,numeric,0.0
+OWNER_SHARE,living_status,Household,Home owners are more stable buyers,+,numeric,0.0
+DEPENDENT_CNT,living_status,Household,Dependents such as teens raise the price,-,numeric,0.0
+SAFETY_RATING_MEAN,driving_record,Household,Safer drivers get better prices,+,numeric,0.0003
+ACCIDENT_FREE_MIN,driving_record,Household,The worst driver record drives the price,+,numeric,0.0
+COMMUTE_MEAN,usage,Household,Heavier use means a higher price,-,numeric,0.0
+TELEMATICS_SHARE,telematics,Household,Telematics opt-in shows engagement,+,numeric,0.0
+TOTAL_NUM_VEH,fleet_size,Vehicle,More cars means a bigger premium,?,numeric,0.0
+VEH_PER_DRIVER,fleet_size,Vehicle,Spare cars per driver change needs,?,numeric,0.0
+VEH_AGE_MEAN,vehicle_age,Vehicle,Older cars need cheaper cover,?,numeric,0.0002
+VEH_AGE_MAX,vehicle_age,Vehicle,The oldest car shows the fleet life stage,?,numeric,0.0002
+MILEAGE_MEAN,usage,Vehicle,Heavier use means a higher price,-,numeric,0.0
+VEH_SAFETY_MEAN,vehicle_safety,Vehicle,Safer cars need cheaper cover,+,numeric,0.0
+ANTI_THEFT_SHARE,vehicle_safety,Vehicle,Anti-theft devices lower the price,+,numeric,0.0
+GARAGE_SHARE,vehicle_safety,Vehicle,Garaged cars lower the price,+,numeric,0.0
+FINANCED_SHARE,financing,Vehicle,Leased or loaned cars need lender sign-off,-,numeric,0.0
+PRIMARY_MAKE,vehicle_make,Vehicle,Car make reflects customer segment,?,categorical,0.0
+VEH_ROWS,listed_vehicles,Vehicle,Cars actually listed on the quote show real coverage need; the policy-table count disagrees in about 80% of quotes,?,numeric,0.0
+DRIVER_X_VEH_ROWS_GROUP,listed_vehicles,Vehicle,"Household shape: drivers (1-2, 3, 4+) by listed cars (1-2, 3-4, 5+)",?,categorical,0.0
+STATE_CD,state,Geography,Market competition differs by state,?,categorical,0.0
+CAT_ZONE,cat_zone,Geography,High catastrophe zone means a higher price,-,numeric,0.0051
+ZIP3,zip,Geography,Local market region,?,categorical,0.0
+PRIMARY_PARKING,parking,Geography,Street parking means higher risk and price,?,categorical,0.0
+QUOTE_CHANNEL,channel,Behaviour,Agent quotes convert better than aggregator quotes,?,categorical,0.0
+MULTI_QUOTE_IND,shopping,Behaviour,Multi-quote shoppers are price-driven,-,numeric,0.0
+DAYS_TO_FOLLOWUP,followup,Behaviour,Slow follow-up loses the customer,-,numeric,0.0
+QUOTE_YEAR,time,Time,Market conditions change over the years,?,numeric,0.0
+ERA_2017,time,Time,Market rules changed in 2017,?,numeric,0.0
+QUOTE_MONTH,season,Time,Renewal season affects shopping,?,numeric,0.0

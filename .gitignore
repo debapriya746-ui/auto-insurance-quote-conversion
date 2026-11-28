@@ -1,0 +1,26 @@
+# Competition data - property of Travelers, not redistributed
+2026-travelers-umc-training/
+2026-travelers-umc-validation/
+2026-travelers-umc-holdout/
+sample_submission.csv
+
+# Competition submissions and row-level predictions
+submissions/
+*.npy
+*.parquet
+*.pkl
+outputs/phase2_oof_predictions.csv
+variable_selection/outputs/step10_holdout_member_preds.csv
+
+# Presentation files and slide QA screenshots
+*.pptx
+*.docx
+deck/qa_*/
+
+# Generated / environment
+__pycache__/
+*.pyc
+catboost_info/
+node_modules/
+.venv/
+.ruff_cache/

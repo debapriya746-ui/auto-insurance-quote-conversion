@@ -1,0 +1,7 @@
+file,split,rows,columns,grain
+policies_train.csv,training,22122,26,one row per quote
+policies_validate_features.csv,validation,7374,24,"one row per quote, no target"
+policies_validate_target.csv,validation,7374,2,POLICY_ID and CONVERT_IND only
+policies_holdout_features.csv,holdout,7375,24,"one row per quote, scored by Kaggle"
+drivers (3 files),all,79615,12,one row per driver
+vehicles (3 files),all,126922,12,one row per car

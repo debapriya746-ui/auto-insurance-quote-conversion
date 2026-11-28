@@ -1,0 +1,45 @@
+{
+  "selected_model": "lightgbm",
+  "selection_split": {
+    "method": "stratified 80/20 split of labeled training data",
+    "seed": 2026,
+    "logistic_regression": {
+      "auc_roc": 0.645539400817956,
+      "precision_at_top_decile": 0.24830699774266365,
+      "top_decile_lift": 2.224207419051188,
+      "base_conversion_rate": 0.11163841807909604,
+      "brier_score": 0.09639235451130648
+    },
+    "lightgbm": {
+      "auc_roc": 0.6750123846885084,
+      "precision_at_top_decile": 0.24830699774266365,
+      "top_decile_lift": 2.224207419051188,
+      "base_conversion_rate": 0.11163841807909604,
+      "brier_score": 0.09526067873550223
+    },
+    "lightgbm_best_iteration": 316
+  },
+  "validation": {
+    "auc_roc": 0.673990772993404,
+    "precision_at_top_decile": 0.24796747967479674,
+    "top_decile_lift": 2.2190681979635327,
+    "base_conversion_rate": 0.11174396528342827,
+    "brier_score": 0.0952921533247563
+  },
+  "training_rows": 22122,
+  "validation_rows": 7374,
+  "holdout_rows": 7375,
+  "holdout_positive_rate": null,
+  "excluded_fields": [
+    "CALL_NOTE",
+    "CONVERT_IND",
+    "POLICY_ID",
+    "SPLIT_FLAG",
+    "ZIP_CD"
+  ],
+  "notes": [
+    "CALL_NOTE is excluded because it is absent from validation/holdout and may contain post-quote information.",
+    "POLICY_ID and SPLIT_FLAG are excluded as identifiers/partition metadata.",
+    "Validation labels are used only for reported evaluation; the final submission model is refit on training plus validation labels."
+  ]
+}

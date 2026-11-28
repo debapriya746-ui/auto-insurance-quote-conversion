@@ -1,0 +1,22 @@
+outer 0 done (342s)
+outer 1 done (280s)
+outer 2 done (270s)
+outer 3 done (282s)
+outer 4 done (272s)
+                     mean_auc      sd  n_groups  n_features      se  paired_diff_vs_all
+set                                                                                    
+top_3                  0.6321  0.0102       3.0         6.0  0.0046             -0.0628
+top_5                  0.6689  0.0092       5.0         9.0  0.0041             -0.0260
+top_7                  0.6807  0.0055       7.0        11.0  0.0024             -0.0142
+top_9                  0.6872  0.0066       9.0        13.4  0.0029             -0.0077
+top_12                 0.6930  0.0050      12.0        17.2  0.0022             -0.0019
+top_15                 0.6940  0.0055      15.0        21.8  0.0025             -0.0008
+top_20                 0.6935  0.0079      20.0        29.2  0.0035             -0.0014
+all                    0.6949  0.0067      30.0        41.0  0.0030              0.0000
+stable                 0.6944  0.0070      17.6        24.8  0.0031             -0.0005
+stable_no_regulated    0.6715  0.0054      14.6        21.8  0.0024             -0.0234
+old_team_set           0.7038  0.0086       NaN        42.0  0.0039              0.0089
+
+Best set: all (AUC 0.6949); one-SE limit 0.6919; chosen: top_12
+Chosen groups (12): ['household_age', 'education', 'time', 'price', 'cat_zone', 'prior_carrier', 'state', 'living_status', 'zip', 'discount', 'coverage', 'household_size']
+Chosen features (17): ['AGE_MEAN', 'AGE_MIN', 'AGE_MAX', 'EDU_SHARE', 'QUOTE_YEAR', 'ERA_2017', 'LOG_QUOTED_AMT', 'PRICE_PER_VEHICLE', 'CAT_ZONE', 'PRIOR_CARRIER_GRP', 'STATE_CD', 'OWNER_SHARE', 'DEPENDENT_CNT', 'ZIP3', 'DISCOUNT_IND', 'COV_PKG_TYPE', 'NUM_DRIVERS']

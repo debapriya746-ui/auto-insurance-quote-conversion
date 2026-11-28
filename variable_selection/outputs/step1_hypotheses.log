@@ -1,0 +1,20 @@
+43 candidate variables in 31 groups and 7 themes
+theme
+Behaviour     3
+Customer      6
+Geography     4
+Household    13
+Price         2
+Time          3
+Vehicle      12
+
+Raw columns still to decide in step 2:
+   table          raw_column          how_used
+policies          SPLIT_FLAG decided in step 2
+policies           CALL_NOTE decided in step 2
+policies     MONTHLY_PREMIUM decided in step 2
+policies CREDIT_SCORE_SCALED decided in step 2
+ drivers    SAFETY_SCORE_ADJ decided in step 2
+ drivers   DRIVER_AGE_MONTHS decided in step 2
+vehicles  VEHICLE_AGE_MONTHS decided in step 2
+vehicles DEPRECIATION_FACTOR decided in step 2

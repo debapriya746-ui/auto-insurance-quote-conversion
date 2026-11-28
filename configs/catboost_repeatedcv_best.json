@@ -1,0 +1,15 @@
+{
+  "chosen": {
+    "bagging_temperature": 0.3290184523903844,
+    "border_count": 90,
+    "depth": 4,
+    "l2_leaf_reg": 19.60280312872512,
+    "learning_rate": 0.02355596086592517,
+    "min_data_in_leaf": 38,
+    "random_strength": 0.05913837226220553
+  },
+  "improved_over_baseline": true,
+  "repeatedcv_best": 0.6948758826813636,
+  "repeatedcv_baseline": 0.6944381716769948,
+  "oof5": 0.6986842483139406
+}

@@ -1,0 +1,10 @@
+column,decision,evidence
+SPLIT_FLAG,DROP,constant: values ['Train'] in labeled and holdout
+POLICY_ID,DROP,"identifier, no meaning"
+CALL_NOTE,DROP,in holdout=False; in validation=False; written after the quote (explains why not bound); present exactly when CREDIT_SCORE>=600 in 100.0% of training rows
+MONTHLY_PREMIUM,DROP,= QUOTED_AMT / 12 in 100.0% of rows
+CREDIT_SCORE_SCALED,DROP,= CREDIT_SCORE / 100 in 100.0% of rows
+SAFETY_SCORE_ADJ,DROP,= 1.25 x SAFETY_RATING in 100.0% of rows
+DRIVER_AGE_MONTHS,DROP,= 12 x DRIVER_AGE in 100.0% of rows
+VEHICLE_AGE_MONTHS,DROP,= 12 x VEHICLE_AGE in 100.0% of rows
+DEPRECIATION_FACTOR,DROP,correlation with VEHICLE_AGE = 0.999 (age-based formula)
