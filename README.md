@@ -87,7 +87,7 @@ Logistic regression and a spline GLM set the linear floor, about 0.089 AUC below
 
 ```
 ├── src/                  core pipeline shared by every script
-│   ├── quote_conversion.py   paths, table aggregation, baseline LR/LightGBM, metrics
+│   ├── quote_conversion.py   paths, table aggregation, baseline models (logistic regression and LightGBM), metrics
 │   └── train_xgboost.py      XGBoost features: primary vehicle, driver x vehicle groups
 ├── variable_selection/   FINAL MODEL: hypothesis-driven selection, step1 ... step11
 ├── experiments/          option1 ... option45, one idea per script (chronological)
