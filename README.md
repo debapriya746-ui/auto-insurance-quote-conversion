@@ -14,17 +14,21 @@ The model gives every quote a conversion score and ranks quotes from most to lea
 | **Data** | 29,496 labeled quotes (2015–2018) across 3 linked tables + 7,375 unlabeled holdout quotes |
 | **Base rate** | 11.2% of quotes convert |
 | **Final model** | Equal-weight rank blend of 4 models (CatBoost, per-era CatBoost, XGBoost, Explainable Boosting Machine) on **16 selected features** |
-| **Performance** | ROC AUC **0.705 ± 0.011** (15-fold repeated CV) · top 10% of quotes convert at **29%** (**2.6× lift**) · top 20% of quotes hold **42%** of all buyers |
+| **Holdout performance** | Competition leaderboard ROC AUC: **0.707 private** (final ranking) · 0.725 public |
+| **Cross-validated performance** | ROC AUC **0.705 ± 0.011** (15 folds) · top 10% of quotes convert at **29%** (**2.6× lift**) · top 20% of quotes hold **42%** of all converters |
 | **Stack** | Python · pandas · scikit-learn · CatBoost · XGBoost · LightGBM · InterpretML (EBM) · SHAP · Optuna |
 
+**How performance was measured.** The 7,375 holdout quotes have no public labels. They were scored only by the competition leaderboard, and the private score is the final, unseen evaluation. The cross-validated numbers use **out-of-fold predictions**: the 29,496 labeled quotes (training + validation sets) are split into 5 folds, repeated 3 times, and each quote is scored by a model that never saw it during training. The cross-validated AUC (0.705) closely matched the private holdout AUC (0.707), so the validation setup was a reliable guide to real performance.
+
 ![Decile lift and cumulative gains](deck/figures/fig_m2_decile_lift.png)
+*Out-of-fold predictions on the 29,496 labeled quotes, sorted by score and cut into 10 equal groups. Left: the actual conversion rate in each group (group 1 = highest scores). Right: the share of all converters captured when quotes are worked from the highest score down, compared with random order.*
 
 ---
 
 ## Highlights
 
 - **Feature engineering beat model complexity.** Summarizing the driver and vehicle tables per household added **+0.062 AUC**. Blending four models added only +0.003.
-- **The validation methodology was tested and then replaced.** The single train/validation split disagreed with the leaderboard. Every later decision used **5 × 3 repeated stratified CV** with paired, fold-by-fold comparisons and an acceptance rule fixed *before* each experiment ran.
+- **The validation methodology was tested and then replaced.** The single train/validation split disagreed with the leaderboard. Every later decision used **5 × 3 repeated stratified CV** with paired, fold-by-fold comparisons and an acceptance rule fixed *before* each experiment ran. The cross-validated AUC of 0.705 predicted the private holdout score of 0.707 almost exactly.
 - **Leakage was caught and discarded.** An apparent +0.02 AUC from target-encoded ZIP codes came from validation labels leaking into the encoding. A nested cross-fitting re-test showed no real gain.
 - **A tempting text field was audited, not used.** The free-text `CALL_NOTE` looked predictive (12.4% vs 8.4% conversion). An audit showed it is templated text that exists exactly when credit score ≥ 600, restates columns already in the data, and is absent from the holdout set.
 - **A market regime change was found in the raw data.** Before 2017, price drove buying. After 2017, household education did. The final model gives price and education a separate column per era.
